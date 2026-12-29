@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>LED Hearts help</title>
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 44rem; margin: 0 auto; padding: 1.5rem;
+       font: 1.125rem/1.6 Arial, Helvetica, sans-serif; }
+h1, h2, h3 { line-height: 1.2; }
+h2 { margin-top: 2.2rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid; padding: .45rem .7rem; text-align: left;
+         vertical-align: top; }
+li { margin: .4rem 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>LED Hearts help</h1>
+<nav aria-labelledby="contents">
+<h2 id="contents">On this page</h2>
+<ul>
+<li><a href="#start">Start</a></li>
+<li><a href="#how-to-play">How to play</a></li>
+<li><a href="#choose-a-game">Choose a game</a></li>
+<li><a href="#how-to-play-the-extended-games">How to play the extended games</a></li>
+<li><a href="#practice">Practice</a></li>
+<li><a href="#settings">Settings</a></li>
+<li><a href="#menus">Menus</a></li>
+<li><a href="#by-ear">Playing LED Hearts by ear</a></li>
+</ul>
+</nav>
+<p>The card game Hearts for four, for blind and sighted players. You can play it entirely by ear. Sighted players see a dark table with cards of light. Both play the same game by the same rules.</p>
+<p>No handheld of about 1980 with Hearts was found. So this is a new game, made in the style of the old ones.</p>
+<p>Play starts the classic game. For more kinds of game, set Game type in the main menu to extended.</p>
+<h2 id="start">Start</h2>
+<p>On Windows, download the installer from the <a href="https://github.com/krperry/led-hearts/releases/latest">latest release</a> and run it. You do not need Python or an administrator password. The installer is not signed, so Windows may warn about it. If there is no release yet, run it from the source code.</p>
+<p>To run from the source code, install <a href="https://docs.astral.sh/uv/">uv</a> and use:</p>
+<pre><code>uv run main.py</code></pre>
+<p>It speaks through JAWS, NVDA or another running screen reader, and uses Windows speech if there is none.</p>
+<p>New to the game? Open Help, then Learn the sounds. <a href="#by-ear">ACCESSIBILITY.md</a> teaches the game by ear.</p>
+<h2 id="how-to-play">How to play</h2>
+<p>Four players with 13 cards each. Take as few points as you can. Each heart is 1 point and the queen of spades is 13. The lowest score wins when somebody has 100.</p>
+<p>First you pass three cards: to the left, in the next hand to the right, then across, and in the fourth hand none. Mark the three with Space and press Enter.</p>
+<p>The player with the 2 of clubs leads it. Follow the suit that was led if you can. The highest card of that suit takes the trick and leads next. There are no trumps.</p>
+<p>In the first trick you may not play points, unless you have nothing else. Hearts may not be led until a heart was played, which is called breaking hearts, unless you have only hearts.</p>
+<p>If one player takes all 26 points, that is shooting the moon. Then this player gets none and the others get 26 each.</p>
+<p>Left and Right Arrow go through your cards, Up and Down Arrow go to another suit, and Enter plays the card. H reads your cards, T the trick, Y the last trick, P the points in this hand, S the score, and L the cards you can play.</p>
+<p>In omnibus hearts the jack of diamonds takes 10 points off.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Space</th><td>Mark a card to pass</td></tr>
+<tr><th scope="row">Enter</th><td>Pass the marked cards, play this card, or go on</td></tr>
+<tr><th scope="row">Left and Right Arrow</th><td>Go through your cards</td></tr>
+<tr><th scope="row">Up and Down Arrow</th><td>Go to another suit</td></tr>
+<tr><th scope="row">P</th><td>Points taken in this hand</td></tr>
+<tr><th scope="row">H</th><td>Your cards</td></tr>
+<tr><th scope="row">T</th><td>The trick on the table</td></tr>
+<tr><th scope="row">Y</th><td>The last trick</td></tr>
+<tr><th scope="row">S</th><td>Score</td></tr>
+<tr><th scope="row">L</th><td>The cards you can play now</td></tr>
+<tr><th scope="row">Left and Right Arrow after a hand</th><td>Go through its tricks</td></tr>
+<tr><th scope="row">A</th><td>Advice, in practice only</td></tr></tbody></table>
+<p>These keys work in every game:</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">R</th><td>What happened last</td></tr>
+<tr><th scope="row">Backspace</th><td>The last message again</td></tr>
+<tr><th scope="row">F1</th><td>What to do now. Press it again for the full help page.</td></tr>
+<tr><th scope="row">Escape</th><td>Stop the game and open the game menu</td></tr></tbody></table>
+<p>The question keys never change the game. The mouse can press the keys and cards in the picture, but is never needed.</p>
+<h2 id="choose-a-game">Choose a game</h2>
+<p>The main menu has Play, Game type, the game, Options, High scores, Settings and Help. The game remembers what you chose, also the next time you start it.</p>
+<p>Game type is classic or extended.</p>
+<h3 id="the-classic-game">The classic game</h3>
+<ul><li><strong>Hearts:</strong> you against three computer players, to 100 points</li></ul>
+<p>Options:</p>
+<ul><li><strong>Computer players:</strong> easy; regular; hard. At first regular. How well they play.</li>
+<li><strong>Computer speed:</strong> slow; regular; fast. At first regular. How long the computer waits before it plays.</li>
+<li><strong>Practice:</strong> Hearts with advice.</li></ul>
+<h3 id="the-extended-games">The extended games</h3>
+<ul><li><strong>Omnibus hearts:</strong> the jack of diamonds takes 10 points off</li>
+<li><strong>Hearts, two players:</strong> two people and two computer players. The cards are hidden until the next person presses Enter.</li></ul>
+<p>Options:</p>
+<ul><li><strong>Computer players:</strong> easy; regular; hard. At first regular. How well they play.</li>
+<li><strong>Computer speed:</strong> slow; regular; fast. At first regular. How long the computer waits before it plays.</li>
+<li><strong>Points that end the game:</strong> 50; 100. At first 100. In the extended games.</li>
+<li><strong>Passing cards:</strong> three cards; none. At first three cards. In the extended games: with or without passing.</li>
+<li><strong>Practice:</strong> Hearts with advice.</li></ul>
+<h2 id="how-to-play-the-extended-games">How to play the extended games</h2>
+<h2 id="practice">Practice</h2>
+<p>Practice is in Options.</p>
+<ul><li><strong>Hearts with advice:</strong> A tells which card the computer would choose with your cards</li></ul>
+<h2 id="settings">Settings</h2>
+<p>The game remembers your choices and high scores in <code>%APPDATA%\LED Hearts</code>.</p>
+<ul><li>Sounds for blind players: on or off. When off, a game has only the game sounds and no speech.</li>
+<li>Game sounds: on or off. These are all the other sounds in a game.</li>
+<li>Announcements: full, short or off</li>
+<li>Speakers: stereo or mono</li>
+<li>Volumes: a master volume and one for each kind of sound. Each can be turned off.</li>
+<li>Display: brightness, high contrast, full screen. The window can be any size.</li>
+<li>Opening announcement: on, off, or play it now</li>
+<li>Try the sound device again: if it did not open at the start</li>
+<li>Restore the default settings: asks first</li></ul>
+<p>Settings change what you hear and see. They never make the game easier. Your screen reader sets the volume of the speech.</p>
+<h2 id="menus">Menus</h2>
+<p>Use Up and Down Arrow or Tab, then Enter or Right Arrow. Left Arrow or Escape goes back. The mouse also works. Leaving the window stops the game.</p>
+<h2 id="by-ear">Playing LED Hearts by ear</h2>
+<p>You need no sight, no stereo and no fast speech to play. The sounds and the picture show the same game at the same moment. Neither tells more than the other, and playing by ear is not an easier game.</p>
+<h3 id="the-first-game-by-ear">The first game by ear</h3>
+<ol><li>Choose Play. You hear your 13 cards by suit, and where the three cards go that you pass.</li>
+<li>Go through your cards with the arrow keys. Mark three with Space and press Enter.</li>
+<li>Each card is told with its player. You also hear it from their side: west on the left, north and you in the middle, east on the right.</li>
+<li>When it is your turn you hear what you must follow. L tells all cards you can play. Press Enter on one.</li>
+<li>P tells the points in this hand, and S the score.</li></ol>
+<p>F1 tells you what to do at any time.</p>
+<h3 id="the-sounds">The sounds</h3>
+<p>Learn the sounds, in Help, plays each of them. Sound quiz tests you.</p>
+<table><thead><tr><th scope="col">What it is</th><th scope="col">What you hear</th></tr></thead><tbody><tr><th scope="row">A card is played</th><td>A short tap from the side of the player</td></tr>
+<tr><th scope="row">A trick is taken</th><td>Two rising beeps from that side</td></tr>
+<tr><th scope="row">Points</th><td>One low beat for each heart</td></tr>
+<tr><th scope="row">The queen of spades</th><td>A long falling tone</td></tr>
+<tr><th scope="row">Hearts are broken</th><td>Three falling bells</td></tr>
+<tr><th scope="row">Three cards are passed</th><td>Three soft rising beeps</td></tr>
+<tr><th scope="row">Somebody shoots the moon</th><td>A long rising tone and a bell</td></tr>
+<tr><th scope="row">You win</th><td>Six rising notes</td></tr>
+<tr><th scope="row">You lose</th><td>Four falling notes</td></tr>
+<tr><th scope="row">This cannot be done</th><td>Two soft notes, the last one lower</td></tr></tbody></table>
+<h3 id="one-ear-or-one-speaker">One ear or one speaker</h3>
+<p>Nothing depends on a side, so mono and stereo tell you the same.</p>
+<h3 id="braille-and-tactile-displays">Braille and tactile displays</h3>
+<p>Everything that is spoken goes through your screen reader, which can also show it in braille. The question keys give the whole state of the game in words, so a one-line display is enough. No key ever has to be held down. This has not been tried with a Monarch or any other device.</p>
+<h3 id="speech">Speech</h3>
+<p>The game speaks through JAWS, NVDA or another running screen reader, or else Windows speech. Settings, then Announcements, has full, short and off. Off keeps what you must act on. Backspace says the last message again, and R tells what happened before it.</p>
+<h3 id="if-something-is-wrong">If something is wrong</h3>
+<ul><li><strong>No sounds:</strong> open Settings and choose Try the sound device again. Then look at Sounds for blind players, Game sounds and the master volume.</li>
+<li><strong>No speech:</strong> make sure your screen reader is running, and that Sounds for blind players is on.</li>
+<li><strong>One sound hides another:</strong> turn that kind of sound down under Settings, then Volumes.</li>
+<li><strong>Lost in a game:</strong> press Escape. Everything stops, and stays stopped until you go on.</li></ul>
+<h3 id="what-has-not-been-tested">What has not been tested</h3>
+<p>The automatic tests check that sounds and words match the game. When this was written, no blind person had tested version 1.0.0. Nor had it been tried with each screen reader or a braille display, or by a person judging whether the sounds are pleasant and easy to tell apart. Please report what you find at <a href="https://github.com/krperry/led-hearts/issues">the project's issues page</a>.</p>
+</main>
+</body>
+</html>

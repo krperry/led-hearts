@@ -127,6 +127,51 @@ Practice is in Options.
 - **Hearts with advice:** A tells which card the computer would choose with
   your cards
 
+## Game controller
+
+A game controller works as soon as you connect it. You never need one. The
+names are those of an Xbox controller. On a PlayStation controller, A is
+Cross, B is Circle, X is Square and Y is Triangle.
+
+### Hearts
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick, left and right | Go through your cards. |
+| Directional pad or left stick, up and down | Go to another suit. |
+| Directional pad or left stick, left and right, after a hand | Go through its tricks. |
+| A | Pass the marked cards, play this card, or go on. |
+| B | Points taken in this hand. |
+| X | Mark a card to pass. |
+| Y | Your cards. |
+| Left bumper | The trick on the table. |
+| Right bumper | The last trick. |
+| Left trigger | The cards you can play now. |
+| Right trigger | Score. |
+| Right stick, up and down | Choose one of these, and press the stick to do it: Advice, in practice only. |
+
+### In every game
+
+| Control | What it does |
+| --- | --- |
+| Start | Stop the game and open the game menu, or go on. |
+| Back | What to do now. Press it again for the full help page. |
+| Press the left stick | The last message again. |
+
+### In the menus
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick | Up and down choose a line. Hold it to go on. Left goes back. |
+| A | Choose the line. |
+| B | Go back. |
+| X | The last message again. |
+| Left and right bumper | The first and the last line. |
+| Back | Help. |
+
+The controller vibrates with what happens in the game, if it can. Controller
+vibration, in Settings, turns that on or off for all LED games.
+
 ## Settings
 
 The game remembers your choices and high scores in `%APPDATA%\LED Hearts`.
@@ -187,6 +232,8 @@ on Linux and macOS, but that has not been tried.
 
 - `game.py`: the rules, passing, points and the computer's play
 - `tables.py`: keys, words and sounds
+- `gamepad.py` and `gamepad_keys.py`: game controllers, the same in all LED
+  games
 - `main.py`: the menus, options and high scores
 - `tricks.py`: following suit, taking tricks and looking ahead, shared by the
   trick games
